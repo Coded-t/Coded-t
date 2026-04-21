@@ -1,4 +1,4 @@
-# Hi there! I'm Coded-t
+# Hi there! I'm Bello Haruna Samuel
 
 ## About Me
 
@@ -7,19 +7,26 @@ I'm a passionate developer with a strong foundation in software development and 
 ## Technical Skills
 
 ### Languages
-- JavaScript
+- JavaScript/typrscript(React native)
 - Python
 - Java
+- dart/flutter
 
 ### Frontend & Mobile
-- React
+- React/ nextjs
 - Flutter
 - HTML/CSS
+- 
 
 ### Backend
 - Node.js
 - Express
 - Django
+- java
+- GO
+- Rust
+- Python
+- php
 
 ### Tools & Platforms
 - Git
@@ -27,17 +34,16 @@ I'm a passionate developer with a strong foundation in software development and 
 - AWS
 
 ## Featured Projects
-- [Project 1](https://github.com/Coded-t/project1) - Brief description of project 1.
-- [Project 2](https://github.com/Coded-t/project2) - Brief description of project 2.
+- [Project 1](https://github.com/Coded-t/Harmony-Music-main) - Brief description of project 1.
+- [Project 2](https://github.com/Coded-t/3d-portfolio) - Brief description of project 2.
 
 ## GitHub Statistics
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Coded-t&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Coded-t&layout=compact&theme=radical)
 
 ## Contact & Social Links
-- Email: youremail@example.com
-- LinkedIn: [Coded-t LinkedIn](https://www.linkedin.com/in/codedt)
-- Twitter: [@Coded_t](https://twitter.com/Coded_t)
+- Email: belloharuna211@gmail.com
+
 
 ## Call to Action
 Feel free to explore my work and connect with me! Let's collaborate and create something amazing together.
